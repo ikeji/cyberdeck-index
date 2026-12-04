@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "f6ba49f8df90a90f305c8e38",
+  "title": "Doom Box",
+  "source": {
+    "url": "https://www.reddit.com/r/cyberDeck/comments/1y8yrq4/doom_box/",
+    "site": "reddit",
+    "label": null
+  },
+  "links": [],
+  "images": [
+    {
+      "origin": "https://i.redd.it/iqq91gc2go4i1.jpeg",
+      "originRaw": "https://i.redd.it/iqq91gc2go4i1.jpeg",
+      "status": "ok",
+      "id": "sha256:af6192de3ac8c724b4d6a55e65cd90ec19106e871a7bf565729417c7c8018133",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/af/af6192de3ac8c724b4d6a55e65cd90ec19106e871a7bf565729417c7c8018133.thumb.webp",
+        "full": "img/af/af6192de3ac8c724b4d6a55e65cd90ec19106e871a7bf565729417c7c8018133.webp"
+      },
+      "fetchedAt": "2026-12-04T14:43:06.905Z"
+    }
+  ],
+  "tags": [],
+  "related": [],
+  "comment": null,
+  "addedAt": "2026-12-04T14:43:06.905Z"
+}

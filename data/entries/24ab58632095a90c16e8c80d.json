@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "24ab58632095a90c16e8c80d",
+  "title": "WIP Cyberdeck from toy computer",
+  "source": {
+    "url": "https://www.reddit.com/r/cyberDeck/comments/1y3ritk/wip_cyberdeck_from_toy_computer/",
+    "site": "reddit",
+    "label": null
+  },
+  "links": [],
+  "images": [
+    {
+      "origin": "https://preview.redd.it/o3xeyzmtwe3i1.jpeg?width=1210&format=pjpg&auto=webp&s=92c6eb75815c22244fed62ffbbd8694ec2d08486",
+      "originRaw": "https://preview.redd.it/o3xeyzmtwe3i1.jpeg?width=1210&format=pjpg&auto=webp&s=92c6eb75815c22244fed62ffbbd8694ec2d08486",
+      "status": "ok",
+      "id": "sha256:5431e0a571fbbbf04f083d7b65b3625661538a295875ba35675e3feee6589e76",
+      "width": 1210,
+      "height": 911,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/54/5431e0a571fbbbf04f083d7b65b3625661538a295875ba35675e3feee6589e76.thumb.webp",
+        "full": "img/54/5431e0a571fbbbf04f083d7b65b3625661538a295875ba35675e3feee6589e76.webp"
+      },
+      "fetchedAt": "2026-12-04T14:45:52.501Z"
+    },
+    {
+      "origin": "https://preview.redd.it/nlzsrzmtwe3i1.jpeg?width=1210&format=pjpg&auto=webp&s=4518dfceb3ac004811e08af34c55e60b8695d93c",
+      "originRaw": "https://preview.redd.it/nlzsrzmtwe3i1.jpeg?width=1210&format=pjpg&auto=webp&s=4518dfceb3ac004811e08af34c55e60b8695d93c",
+      "status": "ok",
+      "id": "sha256:f2096f2512107e2a593f300894112834fa79d799980907d0cfdfbfe67a14159e",
+      "width": 1210,
+      "height": 911,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/f2/f2096f2512107e2a593f300894112834fa79d799980907d0cfdfbfe67a14159e.thumb.webp",
+        "full": "img/f2/f2096f2512107e2a593f300894112834fa79d799980907d0cfdfbfe67a14159e.webp"
+      },
+      "fetchedAt": "2026-12-04T14:45:53.052Z"
+    }
+  ],
+  "tags": [],
+  "related": [],
+  "comment": null,
+  "addedAt": "2026-12-04T14:45:53.052Z"
+}

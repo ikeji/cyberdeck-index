@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "a6cdcb6a7c10e1bd4377d923",
+  "title": "Cardputer Zero + Esp32-s3 CYD",
+  "source": {
+    "url": "https://www.reddit.com/r/cyberDeck/comments/1y5lsxb/cardputer_zero_esp32s3_cyd/",
+    "site": "reddit",
+    "label": null
+  },
+  "links": [],
+  "images": [
+    {
+      "origin": "https://preview.redd.it/4sr4qicpdu3i1.jpeg?width=4032&format=pjpg&auto=webp&s=333c632a58d86483cbdb417184292dcbd495ac23",
+      "originRaw": "https://preview.redd.it/4sr4qicpdu3i1.jpeg?width=4032&format=pjpg&auto=webp&s=333c632a58d86483cbdb417184292dcbd495ac23",
+      "status": "ok",
+      "id": "sha256:4b08c5a592756edf7013835cf9563fb8a7f3b978a44021df6d76209ccb424b8f",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/4b/4b08c5a592756edf7013835cf9563fb8a7f3b978a44021df6d76209ccb424b8f.thumb.webp",
+        "full": "img/4b/4b08c5a592756edf7013835cf9563fb8a7f3b978a44021df6d76209ccb424b8f.webp"
+      },
+      "fetchedAt": "2026-12-04T14:43:44.956Z"
+    },
+    {
+      "origin": "https://preview.redd.it/m9tdeicpdu3i1.jpeg?width=4032&format=pjpg&auto=webp&s=2476ab832de2f5285f8eba63e53017e96b524a0c",
+      "originRaw": "https://preview.redd.it/m9tdeicpdu3i1.jpeg?width=4032&format=pjpg&auto=webp&s=2476ab832de2f5285f8eba63e53017e96b524a0c",
+      "status": "ok",
+      "id": "sha256:6c88c36fb0cb2f95c7999df4e778f27eb123364fe62a40475a0486671e545e5d",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/6c/6c88c36fb0cb2f95c7999df4e778f27eb123364fe62a40475a0486671e545e5d.thumb.webp",
+        "full": "img/6c/6c88c36fb0cb2f95c7999df4e778f27eb123364fe62a40475a0486671e545e5d.webp"
+      },
+      "fetchedAt": "2026-12-04T14:43:46.741Z"
+    },
+    {
+      "origin": "https://preview.redd.it/lc1pcicpdu3i1.jpeg?width=4032&format=pjpg&auto=webp&s=105cfa41e23deeeb10cc384b52bab6a8a962547d",
+      "originRaw": "https://preview.redd.it/lc1pcicpdu3i1.jpeg?width=4032&format=pjpg&auto=webp&s=105cfa41e23deeeb10cc384b52bab6a8a962547d",
+      "status": "ok",
+      "id": "sha256:6e70747b19b174f1973336789e0af763f3f906a339ac6ecfc2dc8ea05517d18a",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/6e/6e70747b19b174f1973336789e0af763f3f906a339ac6ecfc2dc8ea05517d18a.thumb.webp",
+        "full": "img/6e/6e70747b19b174f1973336789e0af763f3f906a339ac6ecfc2dc8ea05517d18a.webp"
+      },
+      "fetchedAt": "2026-12-04T14:43:49.303Z"
+    },
+    {
+      "origin": "https://preview.redd.it/b75cbicpdu3i1.jpeg?width=4032&format=pjpg&auto=webp&s=33b7e10eb66ef1ba3314712e39e17d71f4173323",
+      "originRaw": "https://preview.redd.it/b75cbicpdu3i1.jpeg?width=4032&format=pjpg&auto=webp&s=33b7e10eb66ef1ba3314712e39e17d71f4173323",
+      "status": "ok",
+      "id": "sha256:64376331836397e83e159692318acd6a41c8bc08dff680dfb43d48833f6ffad0",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/64/64376331836397e83e159692318acd6a41c8bc08dff680dfb43d48833f6ffad0.thumb.webp",
+        "full": "img/64/64376331836397e83e159692318acd6a41c8bc08dff680dfb43d48833f6ffad0.webp"
+      },
+      "fetchedAt": "2026-12-04T14:43:51.118Z"
+    },
+    {
+      "origin": "https://preview.redd.it/5zle9icpdu3i1.jpeg?width=4032&format=pjpg&auto=webp&s=cb9448cab6b3925cf8200ce1312951c69b08074b",
+      "originRaw": "https://preview.redd.it/5zle9icpdu3i1.jpeg?width=4032&format=pjpg&auto=webp&s=cb9448cab6b3925cf8200ce1312951c69b08074b",
+      "status": "ok",
+      "id": "sha256:7a53518182cfd7d21b767e6a96ab59254e549cd07fdb956e7c355bf644ffcfc3",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/7a/7a53518182cfd7d21b767e6a96ab59254e549cd07fdb956e7c355bf644ffcfc3.thumb.webp",
+        "full": "img/7a/7a53518182cfd7d21b767e6a96ab59254e549cd07fdb956e7c355bf644ffcfc3.webp"
+      },
+      "fetchedAt": "2026-12-04T14:43:53.675Z"
+    }
+  ],
+  "tags": [],
+  "related": [],
+  "comment": null,
+  "addedAt": "2026-12-04T14:43:53.675Z"
+}

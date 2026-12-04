@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "582752100accf860ee73518f",
+  "title": "WritingDeck",
+  "source": {
+    "url": "https://www.reddit.com/r/cyberDeck/comments/1y4c4kd/writingdeck/",
+    "site": "reddit",
+    "label": null
+  },
+  "links": [],
+  "images": [
+    {
+      "origin": "https://preview.redd.it/2qrb9ajw0k3i1.jpeg?width=3024&format=pjpg&auto=webp&s=0dead7f21390445f73bfb1f2ad3ce75339acb3a0",
+      "originRaw": "https://preview.redd.it/2qrb9ajw0k3i1.jpeg?width=3024&format=pjpg&auto=webp&s=0dead7f21390445f73bfb1f2ad3ce75339acb3a0",
+      "status": "ok",
+      "id": "sha256:1fcf39c7316e58d21782c318fd7220959d619b9dbf7599ea3a3ced21f350a9df",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/1f/1fcf39c7316e58d21782c318fd7220959d619b9dbf7599ea3a3ced21f350a9df.thumb.webp",
+        "full": "img/1f/1fcf39c7316e58d21782c318fd7220959d619b9dbf7599ea3a3ced21f350a9df.webp"
+      },
+      "fetchedAt": "2026-12-04T14:45:37.934Z"
+    },
+    {
+      "origin": "https://preview.redd.it/c2nns6jw0k3i1.jpeg?width=3024&format=pjpg&auto=webp&s=37ec735eebf16234d3bab9b01fb9b25746ed2702",
+      "originRaw": "https://preview.redd.it/c2nns6jw0k3i1.jpeg?width=3024&format=pjpg&auto=webp&s=37ec735eebf16234d3bab9b01fb9b25746ed2702",
+      "status": "ok",
+      "id": "sha256:315390b06d37f55636d9a9d10cb82d4f314f27c4c5718e7d3e629adae8e3e7e8",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/31/315390b06d37f55636d9a9d10cb82d4f314f27c4c5718e7d3e629adae8e3e7e8.thumb.webp",
+        "full": "img/31/315390b06d37f55636d9a9d10cb82d4f314f27c4c5718e7d3e629adae8e3e7e8.webp"
+      },
+      "fetchedAt": "2026-12-04T14:45:41.356Z"
+    },
+    {
+      "origin": "https://preview.redd.it/y5454bjw0k3i1.jpeg?width=3024&format=pjpg&auto=webp&s=52caf163df9ed6b0850d411c93219b25465cff70",
+      "originRaw": "https://preview.redd.it/y5454bjw0k3i1.jpeg?width=3024&format=pjpg&auto=webp&s=52caf163df9ed6b0850d411c93219b25465cff70",
+      "status": "ok",
+      "id": "sha256:f7fb8f93b3757d5e65f878ac9a4179026b0d9cb91e14d035268455d7481326f1",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/f7/f7fb8f93b3757d5e65f878ac9a4179026b0d9cb91e14d035268455d7481326f1.thumb.webp",
+        "full": "img/f7/f7fb8f93b3757d5e65f878ac9a4179026b0d9cb91e14d035268455d7481326f1.webp"
+      },
+      "fetchedAt": "2026-12-04T14:45:43.468Z"
+    },
+    {
+      "origin": "https://preview.redd.it/eyd7s9jw0k3i1.jpeg?width=3024&format=pjpg&auto=webp&s=a142fe7a22710f2f95b5858723550134a76efaa0",
+      "originRaw": "https://preview.redd.it/eyd7s9jw0k3i1.jpeg?width=3024&format=pjpg&auto=webp&s=a142fe7a22710f2f95b5858723550134a76efaa0",
+      "status": "ok",
+      "id": "sha256:8340e465129ce36460e6f133e61249abd89d82ae88c8f73d9a0a7812bab6f369",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/83/8340e465129ce36460e6f133e61249abd89d82ae88c8f73d9a0a7812bab6f369.thumb.webp",
+        "full": "img/83/8340e465129ce36460e6f133e61249abd89d82ae88c8f73d9a0a7812bab6f369.webp"
+      },
+      "fetchedAt": "2026-12-04T14:45:45.414Z"
+    },
+    {
+      "origin": "https://preview.redd.it/vy985clw0k3i1.jpeg?width=4284&format=pjpg&auto=webp&s=cf5e23b8cb169003cf944faab7109a8b54fee060",
+      "originRaw": "https://preview.redd.it/vy985clw0k3i1.jpeg?width=4284&format=pjpg&auto=webp&s=cf5e23b8cb169003cf944faab7109a8b54fee060",
+      "status": "ok",
+      "id": "sha256:e295f1893bc237f325a899357065892f5eb5fd39ec5802c8e7cf0bee1081b942",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/e2/e295f1893bc237f325a899357065892f5eb5fd39ec5802c8e7cf0bee1081b942.thumb.webp",
+        "full": "img/e2/e295f1893bc237f325a899357065892f5eb5fd39ec5802c8e7cf0bee1081b942.webp"
+      },
+      "fetchedAt": "2026-12-04T14:45:48.520Z"
+    }
+  ],
+  "tags": [],
+  "related": [],
+  "comment": null,
+  "addedAt": "2026-12-04T14:45:48.520Z"
+}

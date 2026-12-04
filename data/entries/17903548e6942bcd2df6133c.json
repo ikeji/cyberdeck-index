@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "17903548e6942bcd2df6133c",
+  "title": "LongBerry - They say size doesn't matter.",
+  "source": {
+    "url": "https://www.reddit.com/r/cyberDeck/comments/1y287il/longberry_they_say_size_doesnt_matter/",
+    "site": "reddit",
+    "label": null
+  },
+  "links": [],
+  "images": [
+    {
+      "origin": "https://preview.redd.it/rb0rbuksa13i1.jpeg?width=816&format=pjpg&auto=webp&s=45afd33267b8c5500b7ff49f74b3ac03a22a5478",
+      "originRaw": "https://preview.redd.it/rb0rbuksa13i1.jpeg?width=816&format=pjpg&auto=webp&s=45afd33267b8c5500b7ff49f74b3ac03a22a5478",
+      "status": "ok",
+      "id": "sha256:14d0dd3036422871aeadda02da5a8e9a1ee90d2d6cb08fd0159d410305a46c03",
+      "width": 816,
+      "height": 1280,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/14/14d0dd3036422871aeadda02da5a8e9a1ee90d2d6cb08fd0159d410305a46c03.thumb.webp",
+        "full": "img/14/14d0dd3036422871aeadda02da5a8e9a1ee90d2d6cb08fd0159d410305a46c03.webp"
+      },
+      "fetchedAt": "2026-12-04T14:47:02.759Z"
+    },
+    {
+      "origin": "https://preview.redd.it/a8siquksa13i1.jpeg?width=815&format=pjpg&auto=webp&s=bc052aee6c86439fb959b1c7951accf85f165a5c",
+      "originRaw": "https://preview.redd.it/a8siquksa13i1.jpeg?width=815&format=pjpg&auto=webp&s=bc052aee6c86439fb959b1c7951accf85f165a5c",
+      "status": "ok",
+      "id": "sha256:755ce6a9e5711c638464b9ce587f8830d7a9a80f8c666d2e778d696bbd6bf322",
+      "width": 815,
+      "height": 1280,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/75/755ce6a9e5711c638464b9ce587f8830d7a9a80f8c666d2e778d696bbd6bf322.thumb.webp",
+        "full": "img/75/755ce6a9e5711c638464b9ce587f8830d7a9a80f8c666d2e778d696bbd6bf322.webp"
+      },
+      "fetchedAt": "2026-12-04T14:47:03.271Z"
+    },
+    {
+      "origin": "https://preview.redd.it/3fai0vksa13i1.jpeg?width=814&format=pjpg&auto=webp&s=03a4f6bf51c788aeb7bfdf45837c2341d551529d",
+      "originRaw": "https://preview.redd.it/3fai0vksa13i1.jpeg?width=814&format=pjpg&auto=webp&s=03a4f6bf51c788aeb7bfdf45837c2341d551529d",
+      "status": "ok",
+      "id": "sha256:4f5b7c483655bd903279b06e7f7931a0316b18bf2a28289d23ad7854c0f8aead",
+      "width": 814,
+      "height": 1280,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/4f/4f5b7c483655bd903279b06e7f7931a0316b18bf2a28289d23ad7854c0f8aead.thumb.webp",
+        "full": "img/4f/4f5b7c483655bd903279b06e7f7931a0316b18bf2a28289d23ad7854c0f8aead.webp"
+      },
+      "fetchedAt": "2026-12-04T14:47:03.805Z"
+    }
+  ],
+  "tags": [],
+  "related": [],
+  "comment": null,
+  "addedAt": "2026-12-04T14:47:03.805Z"
+}
