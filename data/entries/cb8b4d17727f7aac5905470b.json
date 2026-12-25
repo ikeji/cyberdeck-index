@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "cb8b4d17727f7aac5905470b",
+  "title": "Badgeware SliderDeck - Printables Badgewa.re Comp Entry",
+  "source": {
+    "url": "https://www.reddit.com/r/3Dprinting/comments/1yizxv2/badgeware_sliderdeck_printables_badgeware_comp/",
+    "site": "reddit",
+    "label": null
+  },
+  "links": [],
+  "images": [
+    {
+      "origin": "https://preview.redd.it/hs2lqgtui37i1.jpeg?width=4032&format=pjpg&auto=webp&s=2a4207ed6cbaf7f86d26f42a79f429cdac395046",
+      "originRaw": "https://preview.redd.it/hs2lqgtui37i1.jpeg?width=4032&format=pjpg&auto=webp&s=2a4207ed6cbaf7f86d26f42a79f429cdac395046",
+      "status": "ok",
+      "id": "sha256:e22ea016f24b71a9708233ccea335d2c7e7b58421c14f6582710e4239c3fc8df",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/e2/e22ea016f24b71a9708233ccea335d2c7e7b58421c14f6582710e4239c3fc8df.thumb.webp",
+        "full": "img/e2/e22ea016f24b71a9708233ccea335d2c7e7b58421c14f6582710e4239c3fc8df.webp"
+      },
+      "fetchedAt": "2026-12-25T12:42:22.217Z"
+    },
+    {
+      "origin": "https://i.redd.it/19vhn6cli37i1.gif",
+      "originRaw": "https://i.redd.it/19vhn6cli37i1.gif",
+      "status": "ok",
+      "id": "sha256:eaaf4925f7852a570198ac0c3565c32fa917666a4c93640c5219fdae75c16702",
+      "width": 800,
+      "height": 450,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/ea/eaaf4925f7852a570198ac0c3565c32fa917666a4c93640c5219fdae75c16702.thumb.webp",
+        "full": "img/ea/eaaf4925f7852a570198ac0c3565c32fa917666a4c93640c5219fdae75c16702.webp"
+      },
+      "fetchedAt": "2026-12-25T12:42:23.334Z"
+    },
+    {
+      "origin": "https://preview.redd.it/kqdjbqwwi37i1.jpeg?width=3024&format=pjpg&auto=webp&s=e69ed36882248e5459ab15a7b74e2b412a1b5920",
+      "originRaw": "https://preview.redd.it/kqdjbqwwi37i1.jpeg?width=3024&format=pjpg&auto=webp&s=e69ed36882248e5459ab15a7b74e2b412a1b5920",
+      "status": "ok",
+      "id": "sha256:7acef71eee37145d85f03b23b6da1da1e2cf0430009573016beac299bdc61e98",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/7a/7acef71eee37145d85f03b23b6da1da1e2cf0430009573016beac299bdc61e98.thumb.webp",
+        "full": "img/7a/7acef71eee37145d85f03b23b6da1da1e2cf0430009573016beac299bdc61e98.webp"
+      },
+      "fetchedAt": "2026-12-25T12:42:26.673Z"
+    },
+    {
+      "origin": "https://preview.redd.it/jutgi05yi37i1.jpeg?width=3024&format=pjpg&auto=webp&s=2d551761f851f93028a84b64fbf17459ef3d149c",
+      "originRaw": "https://preview.redd.it/jutgi05yi37i1.jpeg?width=3024&format=pjpg&auto=webp&s=2d551761f851f93028a84b64fbf17459ef3d149c",
+      "status": "ok",
+      "id": "sha256:4f27ed83545fe8452c2cd7e805c88741f576f33c961362225e56b71669485cc1",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/4f/4f27ed83545fe8452c2cd7e805c88741f576f33c961362225e56b71669485cc1.thumb.webp",
+        "full": "img/4f/4f27ed83545fe8452c2cd7e805c88741f576f33c961362225e56b71669485cc1.webp"
+      },
+      "fetchedAt": "2026-12-25T12:42:32.774Z"
+    },
+    {
+      "origin": "https://preview.redd.it/qkjd5gv0j37i1.jpeg?width=4032&format=pjpg&auto=webp&s=9d6579fff0359eb52b2d63567a24555068573497",
+      "originRaw": "https://preview.redd.it/qkjd5gv0j37i1.jpeg?width=4032&format=pjpg&auto=webp&s=9d6579fff0359eb52b2d63567a24555068573497",
+      "status": "ok",
+      "id": "sha256:7795da36184c6ee7cd050d98a006d2a7f2a4738e127ee7ff863d673e80b82289",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/77/7795da36184c6ee7cd050d98a006d2a7f2a4738e127ee7ff863d673e80b82289.thumb.webp",
+        "full": "img/77/7795da36184c6ee7cd050d98a006d2a7f2a4738e127ee7ff863d673e80b82289.webp"
+      },
+      "fetchedAt": "2026-12-25T12:42:39.238Z"
+    },
+    {
+      "origin": "https://preview.redd.it/13g8y9w9j37i1.jpeg?width=5712&format=pjpg&auto=webp&s=18a7733a90c129e4720a8cfe931fb9c599037c34",
+      "originRaw": "https://preview.redd.it/13g8y9w9j37i1.jpeg?width=5712&format=pjpg&auto=webp&s=18a7733a90c129e4720a8cfe931fb9c599037c34",
+      "status": "ok",
+      "id": "sha256:4b4224d5a273c58f78c9fc7974724956e8a3282d6b7d07276d8991b07320a845",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/4b/4b4224d5a273c58f78c9fc7974724956e8a3282d6b7d07276d8991b07320a845.thumb.webp",
+        "full": "img/4b/4b4224d5a273c58f78c9fc7974724956e8a3282d6b7d07276d8991b07320a845.webp"
+      },
+      "fetchedAt": "2026-12-25T12:42:44.611Z"
+    },
+    {
+      "origin": "https://preview.redd.it/08vkdw72j37i1.jpeg?width=5712&format=pjpg&auto=webp&s=c99913794b2b1163307a76df87e94c122702ba1a",
+      "originRaw": "https://preview.redd.it/08vkdw72j37i1.jpeg?width=5712&format=pjpg&auto=webp&s=c99913794b2b1163307a76df87e94c122702ba1a",
+      "status": "ok",
+      "id": "sha256:4b4224d5a273c58f78c9fc7974724956e8a3282d6b7d07276d8991b07320a845",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/4b/4b4224d5a273c58f78c9fc7974724956e8a3282d6b7d07276d8991b07320a845.thumb.webp",
+        "full": "img/4b/4b4224d5a273c58f78c9fc7974724956e8a3282d6b7d07276d8991b07320a845.webp"
+      },
+      "fetchedAt": "2026-12-25T12:42:47.559Z"
+    },
+    {
+      "origin": "https://preview.redd.it/v9csy6o7j37i1.jpeg?width=3024&format=pjpg&auto=webp&s=e814513ed6ac119895c29ea9910a1f64fd8266b1",
+      "originRaw": "https://preview.redd.it/v9csy6o7j37i1.jpeg?width=3024&format=pjpg&auto=webp&s=e814513ed6ac119895c29ea9910a1f64fd8266b1",
+      "status": "ok",
+      "id": "sha256:5267ba10b430e7a86bd59dc74ddf6f45c96b80667f13c162b0672e431cf8cec0",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/52/5267ba10b430e7a86bd59dc74ddf6f45c96b80667f13c162b0672e431cf8cec0.thumb.webp",
+        "full": "img/52/5267ba10b430e7a86bd59dc74ddf6f45c96b80667f13c162b0672e431cf8cec0.webp"
+      },
+      "fetchedAt": "2026-12-25T12:42:53.297Z"
+    },
+    {
+      "origin": "https://preview.redd.it/5kkicq4oi37i1.jpeg?width=3024&format=pjpg&auto=webp&s=ef6470c157f76b1fdd8e777eaf743626ba09ccf1",
+      "originRaw": "https://preview.redd.it/5kkicq4oi37i1.jpeg?width=3024&format=pjpg&auto=webp&s=ef6470c157f76b1fdd8e777eaf743626ba09ccf1",
+      "status": "ok",
+      "id": "sha256:7bcfff45ff3dbb2e85c265c95c9b48731c21825e470fa65fb3bb72d3e800ec78",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/7b/7bcfff45ff3dbb2e85c265c95c9b48731c21825e470fa65fb3bb72d3e800ec78.thumb.webp",
+        "full": "img/7b/7bcfff45ff3dbb2e85c265c95c9b48731c21825e470fa65fb3bb72d3e800ec78.webp"
+      },
+      "fetchedAt": "2026-12-25T12:42:55.618Z"
+    },
+    {
+      "origin": "https://preview.redd.it/089lup2pi37i1.jpeg?width=3024&format=pjpg&auto=webp&s=5978546bb2d243e6517cfebdc15db90f78edf26e",
+      "originRaw": "https://preview.redd.it/089lup2pi37i1.jpeg?width=3024&format=pjpg&auto=webp&s=5978546bb2d243e6517cfebdc15db90f78edf26e",
+      "status": "ok",
+      "id": "sha256:6e6adb5c1b2e5dab9d468f27aef505012aeb685394d7344df72e1fd9d6fa514f",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/6e/6e6adb5c1b2e5dab9d468f27aef505012aeb685394d7344df72e1fd9d6fa514f.thumb.webp",
+        "full": "img/6e/6e6adb5c1b2e5dab9d468f27aef505012aeb685394d7344df72e1fd9d6fa514f.webp"
+      },
+      "fetchedAt": "2026-12-25T12:43:01.173Z"
+    },
+    {
+      "origin": "https://preview.redd.it/0rbpdrm3j37i1.jpeg?width=3024&format=pjpg&auto=webp&s=21a17d40bc8620dfac980e8ba0757d50cf813102",
+      "originRaw": "https://preview.redd.it/0rbpdrm3j37i1.jpeg?width=3024&format=pjpg&auto=webp&s=21a17d40bc8620dfac980e8ba0757d50cf813102",
+      "status": "ok",
+      "id": "sha256:5267ba10b430e7a86bd59dc74ddf6f45c96b80667f13c162b0672e431cf8cec0",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/52/5267ba10b430e7a86bd59dc74ddf6f45c96b80667f13c162b0672e431cf8cec0.thumb.webp",
+        "full": "img/52/5267ba10b430e7a86bd59dc74ddf6f45c96b80667f13c162b0672e431cf8cec0.webp"
+      },
+      "fetchedAt": "2026-12-25T12:43:10.154Z"
+    },
+    {
+      "origin": "https://preview.redd.it/alg5k90qi37i1.jpeg?width=3024&format=pjpg&auto=webp&s=b6350fa63d07e3a15a15ea749056d775c22ff934",
+      "originRaw": "https://preview.redd.it/alg5k90qi37i1.jpeg?width=3024&format=pjpg&auto=webp&s=b6350fa63d07e3a15a15ea749056d775c22ff934",
+      "status": "ok",
+      "id": "sha256:4aef8d7392a66aab620627147e9ec58219765fb0c01e4820f57a0f7e1dec3ae5",
+      "width": 1200,
+      "height": 1600,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/4a/4aef8d7392a66aab620627147e9ec58219765fb0c01e4820f57a0f7e1dec3ae5.thumb.webp",
+        "full": "img/4a/4aef8d7392a66aab620627147e9ec58219765fb0c01e4820f57a0f7e1dec3ae5.webp"
+      },
+      "fetchedAt": "2026-12-25T12:43:12.105Z"
+    }
+  ],
+  "tags": [],
+  "related": [],
+  "comment": null,
+  "addedAt": "2026-12-25T12:43:12.105Z"
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "23616d2ef31913b3c196c598",
+  "title": "Psionic Badger - A Badgeware and M5Stack CardKB2 folding pocket cyberdeck by Technosonder | Download free STL model | Printables.com",
+  "source": {
+    "url": "https://www.printables.com/model/1930058-psionic-badger-a-badgeware-and-m5stack-cardkb2-fol",
+    "site": "web",
+    "label": null
+  },
+  "links": [],
+  "images": [
+    {
+      "origin": "https://media.printables.com/media/prints/ce1d5a4a-fea5-4c69-ac9e-5502c3ed8385/images/14636188_06247f3c-e0a8-45a9-b4f0-e71bddfcb31f_4f2e43ca-eb46-40ee-97b9-0c4a7c59c569/thumbs/cover/1200x630/png/psionicbadgersplashscreen.png",
+      "originRaw": "https://media.printables.com/media/prints/ce1d5a4a-fea5-4c69-ac9e-5502c3ed8385/images/14636188_06247f3c-e0a8-45a9-b4f0-e71bddfcb31f_4f2e43ca-eb46-40ee-97b9-0c4a7c59c569/thumbs/cover/1200x630/png/psionicbadgersplashscreen.png",
+      "status": "ok",
+      "id": "sha256:2adf78f92012fe3c6d3558cecd3c0da27702ace010d3a3ba6954cd31ec8af06e",
+      "width": 1200,
+      "height": 630,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/2a/2adf78f92012fe3c6d3558cecd3c0da27702ace010d3a3ba6954cd31ec8af06e.thumb.webp",
+        "full": "img/2a/2adf78f92012fe3c6d3558cecd3c0da27702ace010d3a3ba6954cd31ec8af06e.webp"
+      },
+      "fetchedAt": "2026-12-25T12:41:01.001Z"
+    },
+    {
+      "origin": "https://media.printables.com/media/prints/ce1d5a4a-fea5-4c69-ac9e-5502c3ed8385/images/14636188_06247f3c-e0a8-45a9-b4f0-e71bddfcb31f_4f2e43ca-eb46-40ee-97b9-0c4a7c59c569/thumbs/inside/1280x960/png/psionicbadgersplashscreen.webp",
+      "originRaw": "https://media.printables.com/media/prints/ce1d5a4a-fea5-4c69-ac9e-5502c3ed8385/images/14636188_06247f3c-e0a8-45a9-b4f0-e71bddfcb31f_4f2e43ca-eb46-40ee-97b9-0c4a7c59c569/thumbs/inside/1280x960/png/psionicbadgersplashscreen.webp",
+      "status": "ok",
+      "id": "sha256:fe94147bbc125801953bb268aed213224704823898dbe7c7e105c1541e3ab5ea",
+      "width": 1280,
+      "height": 960,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/fe/fe94147bbc125801953bb268aed213224704823898dbe7c7e105c1541e3ab5ea.thumb.webp",
+        "full": "img/fe/fe94147bbc125801953bb268aed213224704823898dbe7c7e105c1541e3ab5ea.webp"
+      },
+      "fetchedAt": "2026-12-25T12:41:01.630Z"
+    },
+    {
+      "origin": "https://media.printables.com/media/prints/ae91c5c2-68e4-4460-8051-7bce53aa9681/previews/thumbs/inside/1280x960/png/31086498-da39-433c-9707-265155a4628c.webp",
+      "originRaw": "https://media.printables.com/media/prints/ae91c5c2-68e4-4460-8051-7bce53aa9681/previews/thumbs/inside/1280x960/png/31086498-da39-433c-9707-265155a4628c.webp",
+      "status": "ok",
+      "id": "sha256:bf071498bb6dd3e675448066398a4fd12640403c2f7cfcdd5cabb08a37cd0c50",
+      "width": 1280,
+      "height": 720,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/bf/bf071498bb6dd3e675448066398a4fd12640403c2f7cfcdd5cabb08a37cd0c50.thumb.webp",
+        "full": "img/bf/bf071498bb6dd3e675448066398a4fd12640403c2f7cfcdd5cabb08a37cd0c50.webp"
+      },
+      "fetchedAt": "2026-12-25T12:41:01.849Z"
+    },
+    {
+      "origin": "https://media.printables.com/media/prints/26c8df96-4047-4534-b4d3-add42d34e6d2/images/14737358_4277ffb0-a0d9-4ceb-8d30-cf4fa12c4529_c2626d74-2de2-4e35-862b-ae46a7b3dccf/thumbs/inside/1280x960/png/psionicbadger_open.webp",
+      "originRaw": "https://media.printables.com/media/prints/26c8df96-4047-4534-b4d3-add42d34e6d2/images/14737358_4277ffb0-a0d9-4ceb-8d30-cf4fa12c4529_c2626d74-2de2-4e35-862b-ae46a7b3dccf/thumbs/inside/1280x960/png/psionicbadger_open.webp",
+      "status": "ok",
+      "id": "sha256:eff4a9794ff19e8824fe78774b0417ff9c3506f7e866328181cd76b44494442c",
+      "width": 1004,
+      "height": 960,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/ef/eff4a9794ff19e8824fe78774b0417ff9c3506f7e866328181cd76b44494442c.thumb.webp",
+        "full": "img/ef/eff4a9794ff19e8824fe78774b0417ff9c3506f7e866328181cd76b44494442c.webp"
+      },
+      "fetchedAt": "2026-12-25T12:41:02.423Z"
+    },
+    {
+      "origin": "https://media.printables.com/media/prints/fb6b5563-578c-450b-b22f-195016adf5b8/images/14737359_734f9f76-5632-4109-94e6-c503c9191310_9c1f58c5-ef46-43fa-b01e-474ba95f79e8/thumbs/inside/1280x960/png/psionicbadger_closed.webp",
+      "originRaw": "https://media.printables.com/media/prints/fb6b5563-578c-450b-b22f-195016adf5b8/images/14737359_734f9f76-5632-4109-94e6-c503c9191310_9c1f58c5-ef46-43fa-b01e-474ba95f79e8/thumbs/inside/1280x960/png/psionicbadger_closed.webp",
+      "status": "ok",
+      "id": "sha256:99db1aa32cc41cb2eee6c867b8099e4356175968f376156ac94e69cf4a34d274",
+      "width": 1004,
+      "height": 960,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/99/99db1aa32cc41cb2eee6c867b8099e4356175968f376156ac94e69cf4a34d274.thumb.webp",
+        "full": "img/99/99db1aa32cc41cb2eee6c867b8099e4356175968f376156ac94e69cf4a34d274.webp"
+      },
+      "fetchedAt": "2026-12-25T12:41:03.051Z"
+    }
+  ],
+  "tags": [],
+  "related": [],
+  "comment": null,
+  "addedAt": "2026-12-25T12:41:03.052Z"
+}

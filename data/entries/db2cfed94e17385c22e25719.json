@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "db2cfed94e17385c22e25719",
+  "title": "SolarWriter update",
+  "source": {
+    "url": "https://www.reddit.com/r/SolarOS/comments/1yfulqz/solarwriter_update/",
+    "site": "reddit",
+    "label": null
+  },
+  "links": [],
+  "images": [
+    {
+      "origin": "https://preview.redd.it/srgymf9ygb6i1.jpeg?width=4096&format=pjpg&auto=webp&s=8235e0c2ce01f014c8e19b7a3fe843230d66121f",
+      "originRaw": "https://preview.redd.it/srgymf9ygb6i1.jpeg?width=4096&format=pjpg&auto=webp&s=8235e0c2ce01f014c8e19b7a3fe843230d66121f",
+      "status": "ok",
+      "id": "sha256:3530197c6746089ac45efcdd11c48d7f9fef4a435da08bcc872856ee3a97d4e1",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/35/3530197c6746089ac45efcdd11c48d7f9fef4a435da08bcc872856ee3a97d4e1.thumb.webp",
+        "full": "img/35/3530197c6746089ac45efcdd11c48d7f9fef4a435da08bcc872856ee3a97d4e1.webp"
+      },
+      "fetchedAt": "2026-12-25T12:44:13.676Z"
+    },
+    {
+      "origin": "https://preview.redd.it/0um4avfygb6i1.jpeg?width=4096&format=pjpg&auto=webp&s=d630036a19d4099e3bcf394b79f1051e45cfc5be",
+      "originRaw": "https://preview.redd.it/0um4avfygb6i1.jpeg?width=4096&format=pjpg&auto=webp&s=d630036a19d4099e3bcf394b79f1051e45cfc5be",
+      "status": "ok",
+      "id": "sha256:442d4404efc176beb77e9f37d0fc5d1d390747f8c50790ac01f496dfb9b7caf0",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/44/442d4404efc176beb77e9f37d0fc5d1d390747f8c50790ac01f496dfb9b7caf0.thumb.webp",
+        "full": "img/44/442d4404efc176beb77e9f37d0fc5d1d390747f8c50790ac01f496dfb9b7caf0.webp"
+      },
+      "fetchedAt": "2026-12-25T12:44:16.131Z"
+    },
+    {
+      "origin": "https://preview.redd.it/4ov4imkygb6i1.jpeg?width=4096&format=pjpg&auto=webp&s=f238da3a38b940cb5fa96c74406221bbea3c9836",
+      "originRaw": "https://preview.redd.it/4ov4imkygb6i1.jpeg?width=4096&format=pjpg&auto=webp&s=f238da3a38b940cb5fa96c74406221bbea3c9836",
+      "status": "ok",
+      "id": "sha256:241e66aa96db146168e600c735a56a3891f21d393005e9369f4400c82216ec4c",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/24/241e66aa96db146168e600c735a56a3891f21d393005e9369f4400c82216ec4c.thumb.webp",
+        "full": "img/24/241e66aa96db146168e600c735a56a3891f21d393005e9369f4400c82216ec4c.webp"
+      },
+      "fetchedAt": "2026-12-25T12:44:19.447Z"
+    },
+    {
+      "origin": "https://preview.redd.it/b01x2dpygb6i1.jpeg?width=4096&format=pjpg&auto=webp&s=8d120759cb1a8fe10e1d1b7997a460f45f97c36b",
+      "originRaw": "https://preview.redd.it/b01x2dpygb6i1.jpeg?width=4096&format=pjpg&auto=webp&s=8d120759cb1a8fe10e1d1b7997a460f45f97c36b",
+      "status": "ok",
+      "id": "sha256:7bea1276970d67d4df74d3db038dfc7b61becf25b27c4ee2ffa20ee7829af31b",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/7b/7bea1276970d67d4df74d3db038dfc7b61becf25b27c4ee2ffa20ee7829af31b.thumb.webp",
+        "full": "img/7b/7bea1276970d67d4df74d3db038dfc7b61becf25b27c4ee2ffa20ee7829af31b.webp"
+      },
+      "fetchedAt": "2026-12-25T12:44:20.484Z"
+    }
+  ],
+  "tags": [],
+  "related": [],
+  "comment": null,
+  "addedAt": "2026-12-25T12:44:20.484Z"
+}

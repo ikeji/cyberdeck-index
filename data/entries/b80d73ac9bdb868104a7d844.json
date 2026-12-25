@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "b80d73ac9bdb868104a7d844",
+  "title": "Phone deck with handwired ortholinear keyboard",
+  "source": {
+    "url": "https://www.reddit.com/r/cyberDeck/comments/1yawhre/phone_deck_with_handwired_ortholinear_keyboard/",
+    "site": "reddit",
+    "label": null
+  },
+  "links": [],
+  "images": [
+    {
+      "origin": "https://preview.redd.it/4zkpfzpqv45i1.jpeg?width=4000&format=pjpg&auto=webp&s=a788ff9936741d3ef1884bff8c2151a4049ff737",
+      "originRaw": "https://preview.redd.it/4zkpfzpqv45i1.jpeg?width=4000&format=pjpg&auto=webp&s=a788ff9936741d3ef1884bff8c2151a4049ff737",
+      "status": "ok",
+      "id": "sha256:4ed4e62b0b30f5c0d40b2c84d60bb80d9b63987cf819e2b64825583fd584b8d6",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/4e/4ed4e62b0b30f5c0d40b2c84d60bb80d9b63987cf819e2b64825583fd584b8d6.thumb.webp",
+        "full": "img/4e/4ed4e62b0b30f5c0d40b2c84d60bb80d9b63987cf819e2b64825583fd584b8d6.webp"
+      },
+      "fetchedAt": "2026-12-25T12:45:40.617Z"
+    },
+    {
+      "origin": "https://preview.redd.it/9g2v6ugrv45i1.jpeg?width=4000&format=pjpg&auto=webp&s=ab638bde1d7523acdde59ec0b5a6b74a4b7a788b",
+      "originRaw": "https://preview.redd.it/9g2v6ugrv45i1.jpeg?width=4000&format=pjpg&auto=webp&s=ab638bde1d7523acdde59ec0b5a6b74a4b7a788b",
+      "status": "ok",
+      "id": "sha256:730bab2fa9b42d9937fb76fd0f39c9124e0c431fc8603aa34419d927e744b432",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/73/730bab2fa9b42d9937fb76fd0f39c9124e0c431fc8603aa34419d927e744b432.thumb.webp",
+        "full": "img/73/730bab2fa9b42d9937fb76fd0f39c9124e0c431fc8603aa34419d927e744b432.webp"
+      },
+      "fetchedAt": "2026-12-25T12:45:42.259Z"
+    },
+    {
+      "origin": "https://preview.redd.it/fj3sqp0sv45i1.jpeg?width=4000&format=pjpg&auto=webp&s=7a0736a6d6701046a702659dc996e1cf58a0d24b",
+      "originRaw": "https://preview.redd.it/fj3sqp0sv45i1.jpeg?width=4000&format=pjpg&auto=webp&s=7a0736a6d6701046a702659dc996e1cf58a0d24b",
+      "status": "ok",
+      "id": "sha256:63957942899a355d0186a863da46beae58bdfa767d38cab10cbedf8493f8130e",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/63/63957942899a355d0186a863da46beae58bdfa767d38cab10cbedf8493f8130e.thumb.webp",
+        "full": "img/63/63957942899a355d0186a863da46beae58bdfa767d38cab10cbedf8493f8130e.webp"
+      },
+      "fetchedAt": "2026-12-25T12:45:43.854Z"
+    }
+  ],
+  "tags": [],
+  "related": [],
+  "comment": null,
+  "addedAt": "2026-12-25T12:45:43.854Z"
+}

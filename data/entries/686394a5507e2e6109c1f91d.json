@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "686394a5507e2e6109c1f91d",
+  "title": "Portable Raspberry Pi 5-powered cyberdeck inspired by BB Pod from Death Stranding",
+  "source": {
+    "url": "https://www.reddit.com/r/cyberDeck/comments/1yq98cg/portable_raspberry_pi_5powered_cyberdeck_inspired/",
+    "site": "reddit",
+    "label": null
+  },
+  "links": [],
+  "images": [
+    {
+      "origin": "https://external-preview.redd.it/am5sZDgzMWNoeDhpMa2EwRGHqRB7U43BpK4j-Xnp8l8s4OjMZ6bmXBnuPsx-.png?format=pjpg&auto=webp&s=f2db20eee3066fc0998cc5f316b545f1772083da",
+      "originRaw": "https://external-preview.redd.it/am5sZDgzMWNoeDhpMa2EwRGHqRB7U43BpK4j-Xnp8l8s4OjMZ6bmXBnuPsx-.png?format=pjpg&auto=webp&s=f2db20eee3066fc0998cc5f316b545f1772083da",
+      "status": "ok",
+      "id": "sha256:b8885e6476b98b9bf921f9056e9cc96a41d5eab611bfd5f4f3504fc8e12019b7",
+      "width": 1600,
+      "height": 900,
+      "mime": "image/webp",
+      "files": {
+        "thumb": "img/b8/b8885e6476b98b9bf921f9056e9cc96a41d5eab611bfd5f4f3504fc8e12019b7.thumb.webp",
+        "full": "img/b8/b8885e6476b98b9bf921f9056e9cc96a41d5eab611bfd5f4f3504fc8e12019b7.webp"
+      },
+      "fetchedAt": "2026-12-25T12:38:22.042Z"
+    }
+  ],
+  "tags": [],
+  "related": [],
+  "comment": null,
+  "addedAt": "2026-12-25T12:38:22.042Z"
+}
